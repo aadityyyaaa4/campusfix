@@ -1,0 +1,712 @@
+{
+  "sourceYear": "2025-26",
+  "scope": "Pune district engineering and technology institutes participating in Maharashtra CET Cell undergraduate technical-course CAP",
+  "sourceList": "https://fe2025.mahacet.org/StaticPages/frmInstituteList",
+  "candidateCodesChecked": 133,
+  "candidateCodesVerified": 133,
+  "districtMatch": "Pune",
+  "institutes": [
+    {
+      "capInstituteCode": "06004",
+      "name": "Government College of Engineering & Research, Avasari Khurd",
+      "address": "Avasari, Tal. Ambegaon. Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Government",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06004"
+    },
+    {
+      "capInstituteCode": "06122",
+      "name": "TSSMS's Pd. Vasantdada Patil Institute of Technology, Bavdhan, Pune",
+      "address": "S. V. No. 33/22, Bavdhan(Khurd), Tal-Mulashi Near Chadani Chwok,Tal-Mulashi Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06122"
+    },
+    {
+      "capInstituteCode": "06138",
+      "name": "Genba Sopanrao Moze Trust Parvatibai Genba Moze College of Engineering,Wagholi, Pune",
+      "address": "Gat No. 2181, Wagholi, Tal Haveli Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06138"
+    },
+    {
+      "capInstituteCode": "06139",
+      "name": "Progressive Education Society's Modern College of Engineering, Pune",
+      "address": "P.E.S. Modern College of Engineering, 1186 A, Shivajinagar, Off. J.M. Road, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06139"
+    },
+    {
+      "capInstituteCode": "06141",
+      "name": "Jaywant Shikshan Prasarak Mandal's,Rajarshi Shahu College of Engineering, Tathawade, Pune",
+      "address": "S. No. 80/3, Mumbai Pune Bypass Highway, Tathawade,Tal-Munshi, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06141"
+    },
+    {
+      "capInstituteCode": "06144",
+      "name": "Genba Sopanrao Moze College of Engineering, Baner-Balewadi, Pune",
+      "address": "Survey No. 25/1/3, Infront of Chatrapati Shivaji Sports Stadium, Balewadi, Tal. Haveli, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06144"
+    },
+    {
+      "capInstituteCode": "06145",
+      "name": "JSPM'S Jaywantrao Sawant College of Engineering,Pune",
+      "address": "S. No. 58, Indrayani Nagar, Handewadi Road, Hadapsar, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06145"
+    },
+    {
+      "capInstituteCode": "06146",
+      "name": "MIT Academy of Engineering,Alandi, Pune",
+      "address": "Alandi (D) Tal. Khed, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06146"
+    },
+    {
+      "capInstituteCode": "06149",
+      "name": "Siddhant College of Engineering, A/p Sudumbare, Tal.Maval, Dist-Pune",
+      "address": "Chakan Talegaon Road, At Post Sudumbare, Tal. Maval Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06149"
+    },
+    {
+      "capInstituteCode": "06155",
+      "name": "G.H.Raisoni College of Engineering & Management, Wagholi, Pune",
+      "address": "Gat No. 1200 , Domkhel Road, Wagholi,Tal-Haveli, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06155"
+    },
+    {
+      "capInstituteCode": "06156",
+      "name": "Marathwada Mitra Mandal's College of Engineering, Karvenagar, Pune",
+      "address": "Survey No 18, Plot No. 5/3, CTS No.205, Karvenagar, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06156"
+    },
+    {
+      "capInstituteCode": "06175",
+      "name": "Pimpri Chinchwad Education Trust, Pimpri Chinchwad College of Engineering, Pune",
+      "address": "Sector 26, Pradhikaran, Nigdi Pradhikaran, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06175"
+    },
+    {
+      "capInstituteCode": "06177",
+      "name": "Sinhgad College of Engineering, Vadgaon (BK), Pune",
+      "address": "44/1, Vadgaon,(bk) off Sinhgad Road Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06177"
+    },
+    {
+      "capInstituteCode": "06178",
+      "name": "Sinhgad Technical Education Society's Smt. Kashibai Navale College of Engineering,Vadgaon,Pune",
+      "address": "S. No. 44/1, Vadgaon(bk) off Sinhgad Road, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06178"
+    },
+    {
+      "capInstituteCode": "06179",
+      "name": "Indira College of Engineering & Management, Pune",
+      "address": "Survey No.64,65,Gat No.276, At Post Parandwadi, Near Somatne Phata, Tal- Maval Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06179"
+    },
+    {
+      "capInstituteCode": "06182",
+      "name": "Sinhgad Technical Education Society, Sinhgad Institute of Technology and Science, Narhe (Ambegaon)",
+      "address": "Opp. Wasternly By Pass, Narhe, Ambegaon, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06182"
+    },
+    {
+      "capInstituteCode": "06183",
+      "name": "Al-Ameen Educational and Medical Foundation, College of Engineering, Koregaon, Bhima",
+      "address": "Sharad Campus Pimpal, Jagtap Road A/P, Koregaon Bhima Tal-Shirur, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06183"
+    },
+    {
+      "capInstituteCode": "06184",
+      "name": "K. J.'s Educational Institut Trinity College of Engineering and Research, Pisoli, Haveli",
+      "address": "S.No. 25/27, Pisoli, Tal.Haveli Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06184"
+    },
+    {
+      "capInstituteCode": "06185",
+      "name": "Sinhgad Institute of Technology",
+      "address": "Gat No.309/310/314, Pune-Mumbai Express Highway, kusgaon(BK), Lonavala Pune , 410401",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06185"
+    },
+    {
+      "capInstituteCode": "06187",
+      "name": "Sinhgad Academy of Engineering, Kondhwa (BK) Kondhwa-Saswad Road, Pune",
+      "address": "S.No.40/4A, Kondhwa(BK), Kondhwa-Saswad Road, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06187"
+    },
+    {
+      "capInstituteCode": "06203",
+      "name": "Marathwada Mitra Mandal's Institute of Technology, Lohgaon, Pune",
+      "address": "Survey No.35, Plot No. 5/6, Lohgaon Tal. Haveli Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06203"
+    },
+    {
+      "capInstituteCode": "06206",
+      "name": "Pune District Education Association's College of Engineering, Manjari(Bk), Hadapsar, Pune",
+      "address": "Hadapsar-Manjari Road, Manjari(BK),Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06206"
+    },
+    {
+      "capInstituteCode": "06207",
+      "name": "Dr. D. Y. Patil Unitech Society's Dr. D. Y. Patil Institute of Technology, Pimpri, Pune",
+      "address": "Sant Tukaram Nagar, Pimpri, Pune“",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06207"
+    },
+    {
+      "capInstituteCode": "06271",
+      "name": "Pune Institute of Computer Technology",
+      "address": "Sr.No. 27, Pune -Satara Road,Dhankavdi, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06271"
+    },
+    {
+      "capInstituteCode": "06272",
+      "name": "Dr. D. Y. Patil Pratishthan's D.Y.Patil College of Engineering Akurdi, Pune",
+      "address": "Sector-29,Nigdi Pradhikaran, Akurdi, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06272"
+    },
+    {
+      "capInstituteCode": "06273",
+      "name": "Bansilal Ramnath Agarawal Charitable Trust's Vishwakarma Institute of Technology, Bibwewadi, Pune",
+      "address": "666, Upper Indira Nagar, Bibwewadi, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06273"
+    },
+    {
+      "capInstituteCode": "06274",
+      "name": "PVG's College of Engineering, Technology & Management",
+      "address": "44, Vidyanagari, Parvati, Shivdarshan Chowk, Near Muktangan English School, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06274"
+    },
+    {
+      "capInstituteCode": "06275",
+      "name": "Shivnagar Vidya Prasarak Mandal's College of Engineering, Malegaon-Baramati",
+      "address": "Malegaon BK, Tal: Baramati Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06275"
+    },
+    {
+      "capInstituteCode": "06276",
+      "name": "MKSSS's Cummins College of Engineering for Women, Karvenagar,Pune",
+      "address": "Karvenagar, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06276"
+    },
+    {
+      "capInstituteCode": "06278",
+      "name": "All India Shri Shivaji Memorial Society's College of Engineering, Pune",
+      "address": "Kennedy Road, Near R.T.O., Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06278"
+    },
+    {
+      "capInstituteCode": "06281",
+      "name": "Modern Education Society's Wadia College of Engineering, Pune",
+      "address": "Wadia College Campus 19, Late Prin. V. K. Jog Path, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06281"
+    },
+    {
+      "capInstituteCode": "06282",
+      "name": "All India Shri Shivaji Memorial Society's Institute of Information Technology,Pune",
+      "address": "Kennedy Road, Near RTO, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06282"
+    },
+    {
+      "capInstituteCode": "06284",
+      "name": "Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati Dist.Pune",
+      "address": "Vidyanagari, Bhigwan Road, Baramati Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06284"
+    },
+    {
+      "capInstituteCode": "06285",
+      "name": "Bharati Vidyapeeth's College of Engineering for Women, Katraj, Dhankawadi, Pune",
+      "address": "Katraj,Dhankawadi campus, Pune-Satara Road, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06285"
+    },
+    {
+      "capInstituteCode": "06298",
+      "name": "Zeal Education Society's Zeal College of Engineering & Reserch, Narhe, Pune",
+      "address": "Survey No.39, Narhe-Dhayari Road, Narhe Pune-411 041",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06298"
+    },
+    {
+      "capInstituteCode": "06307",
+      "name": "Dhole Patil Education Society, Dhole Patil College of Engineering, Wagholi, Tal. Haveli",
+      "address": "1284, Ubale Nagar, Wagholi, Taluka Haveli Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06307"
+    },
+    {
+      "capInstituteCode": "06310",
+      "name": "Nutan Maharashtra Vidya Prasarak Mandal, Nutan Maharashtra Institute of Engineering &Technology, Talegaon station, Pune",
+      "address": "Vishnupuri Talegaon Station, Taluka Mavel, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06310"
+    },
+    {
+      "capInstituteCode": "06311",
+      "name": "Jayawant Shikshan Prasarak Mandal, Bhivarabai Sawant Institute of Technology & Research, Wagholi",
+      "address": "Gut No. 720/1 & 2, Pune Nagar Road, Wagholi, Tal. Hawali Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06311"
+    },
+    {
+      "capInstituteCode": "06319",
+      "name": "Shahajirao Patil Vikas Pratishthan, S.B.Patil College of Engineering, Vangali, Tal. Indapur",
+      "address": "Gut No. 58, Village Vangali, Tal. Indapur Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06319"
+    },
+    {
+      "capInstituteCode": "06320",
+      "name": "K.J.'s Educational Institute's K.J.College of Engineering & Management Research, Pisoli",
+      "address": "Survey No. 25/27, Post Yevalewadi, Village Pisoli, Near Bopdev Ghat, Near Hotel Garwa, Tal. Haveli. Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06320"
+    },
+    {
+      "capInstituteCode": "06322",
+      "name": "Shree Gajanan Maharaj Shikshan Prasarak Manda'l Sharadchandra Pawar College of Engineering, Dumbarwadi",
+      "address": "At Dumberwadi, Post Khamundi(Otur), Tal. Junnar Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06322"
+    },
+    {
+      "capInstituteCode": "06324",
+      "name": "Rajgad Technical Campus",
+      "address": "S.No. 237, Dhangwadi, Tal. Bhor. Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06324"
+    },
+    {
+      "capInstituteCode": "06325",
+      "name": "Alard Charitable Trust's Alard College of Engineering and Management, Pune",
+      "address": "Sr. No. 50, Marunji, Tal-Mulshi, Nr. Rajiv Gandhi IT Park, Hinjewadi, Dist. Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06325"
+    },
+    {
+      "capInstituteCode": "06609",
+      "name": "Jaihind College Of Engineering,Kuran",
+      "address": "G. No. 441, Kuran, Tal: Junnar, Pune 410511",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06609"
+    },
+    {
+      "capInstituteCode": "06622",
+      "name": "ISBM College Of Engineering Pune",
+      "address": "Survey No.44/1, 44/1/2, Nande Village Taluka Mulshi , Pune 411042",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06622"
+    },
+    {
+      "capInstituteCode": "06625",
+      "name": "Universal College of Engineering & Research, Sasewadi",
+      "address": "Gat No. 430, Sasewadi, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06625"
+    },
+    {
+      "capInstituteCode": "06628",
+      "name": "Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune",
+      "address": "Gat No. 541/2, 527 off.Pune-Solapur Highway No. 9, A/P-Swami-Chincholi, Tahsil - Daund, Pune , 413130",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06628"
+    },
+    {
+      "capInstituteCode": "06632",
+      "name": "Navsahyadri Education Society's Group of Institutions",
+      "address": "Gat. N0. 69,70,71, Mouje : Naigaon, Tal. Bhor, Pune , 412205",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06632"
+    },
+    {
+      "capInstituteCode": "06634",
+      "name": "KJEI's Trinity Academy of Engineering, Yewalewadi, Pune",
+      "address": "Svy.NO.25&27,At pisoli,Post Yevalewadi,Tal-Haveli,Bopdeo Ghat,Pune 411048",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06634"
+    },
+    {
+      "capInstituteCode": "06635",
+      "name": "Samarth College of Engineering and Management",
+      "address": "Gat No. 28/1, At Bangarwadi, Post Belhe, Tal. Junnar Pune , 412410",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06635"
+    },
+    {
+      "capInstituteCode": "06649",
+      "name": "TSSM's Bhivarabai Sawant College of Engineering and Research, Narhe, Pune",
+      "address": "S.No. 12/1/2 and 12/2/2, Narhe, Taluka Haveli, Pune 411048",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06649"
+    },
+    {
+      "capInstituteCode": "06715",
+      "name": "Babasaheb Phadtare Engineering & Technology Kalamb-Walchandnagar Tal Indapur Dist Pune",
+      "address": "S.No.40/1 Kalamb Walchandnagar, Tal-Indapur Dist Pune. 413114",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06715"
+    },
+    {
+      "capInstituteCode": "06732",
+      "name": "Ajeenkya DY Patil School of Engineering, Lohegaon, Pune",
+      "address": "Dr. D. Y. Patil Knowledge City, S. No. 136, Charholi (Bk), Via Lohegaon, Tal.- Haveli, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06732"
+    },
+    {
+      "capInstituteCode": "06754",
+      "name": "International Institute of Information Technology (I²IT), Pune.",
+      "address": "P-14, Rajiv Gandhi Infotech Park, Hinjawadi, Pune 411057",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06754"
+    },
+    {
+      "capInstituteCode": "06755",
+      "name": "JSPM Narhe Technical Campus, Pune.",
+      "address": "S.No.12/2/2, 14/9, Narhe, Pune 411041",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06755"
+    },
+    {
+      "capInstituteCode": "06758",
+      "name": "Sahyadri Valley College of Engineering & Technology, Rajuri, Pune.",
+      "address": "A/P Rajuri, Taluka-Junnar, Dist-Pune. 412411",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06758"
+    },
+    {
+      "capInstituteCode": "06759",
+      "name": "Shree Ramchandra College of Engineering, Lonikand,Pune",
+      "address": "Gat No. 351 & 333/1 At post Lonikand, Taluka Haveli, Dist. Pune 412216",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06759"
+    },
+    {
+      "capInstituteCode": "06767",
+      "name": "Suman Ramesh Tulsiani Technical Campus Faculty of Engineering, Kamshet,Pune.",
+      "address": "Kamshet, Taluka Maval, Dist. Pune 410405",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06767"
+    },
+    {
+      "capInstituteCode": "06768",
+      "name": "P.K. Technical Campus, Pune.",
+      "address": "Gat. No.714(Old 1680), Post Kadachiwadi, Post Chakan, Tal. Khed. Dist. Pune 410501",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06768"
+    },
+    {
+      "capInstituteCode": "06769",
+      "name": "Rasiklal M. Dhariwal Sinhgad Technical Institutes Campus, Warje, Pune.",
+      "address": "111/1, Warje, Tal.Haveli, Dist. Pune 411058",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06769"
+    },
+    {
+      "capInstituteCode": "06770",
+      "name": "SKN Sinhgad Institute of Technology & Science, Kusgaon(BK),Pune.",
+      "address": "Gat No.309, Kusgaon Budruk, Opp. Pune Mumbai Express Highway, Kusgaon, Lonavala, Pune. 410401",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06770"
+    },
+    {
+      "capInstituteCode": "06771",
+      "name": "Flora Institute of Technology, Khopi, Near Khed Shivapur Toll Plaza, Pune",
+      "address": "49/1, Khopi, Nr. Khed-Shivapur Toll Plaza, Off Pune-Banglore Highway, Taluka-Bhor,Dist.Pune , 412205",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06771"
+    },
+    {
+      "capInstituteCode": "06772",
+      "name": "NBN Sinhgad Technical Institutes Campus, Pune",
+      "address": "10/1, Ambegaon Budruk, Tal.Haveli, Dist.Pune. 411041",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06772"
+    },
+    {
+      "capInstituteCode": "06794",
+      "name": "Anantrao Pawar College of Engineering & Research, Pune",
+      "address": "S.No.103, Parvati Ramana Shahu College Road, Pune.",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06794"
+    },
+    {
+      "capInstituteCode": "06795",
+      "name": "Shri.Someshwar Shikshan Prasarak Mandal, Sharadchandra Pawar College of Engineering & Technology, Someshwar Nagar",
+      "address": "Gat No. 53, Waghalwadi, Post Someshwar nagar, Tal. Baramati, Dist. Pune.",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06795"
+    },
+    {
+      "capInstituteCode": "06796",
+      "name": "Bharati Vidyapeeth's College of Engineering,Lavale, Pune",
+      "address": "At Post Lavale, Pune-412115",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06796"
+    },
+    {
+      "capInstituteCode": "06808",
+      "name": "Keystone School of Engineering, Pune",
+      "address": "Sr.No.305/7, 306, 307/5 & 308/21 Urli Devachi, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06808"
+    },
+    {
+      "capInstituteCode": "06815",
+      "name": "Vidya Prasarini Sabha's College of Engineering & Technology, Lonavala",
+      "address": "Gat No. 685, Mouje-Waksai, Tah- Maval, Dist Pune.",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06815"
+    },
+    {
+      "capInstituteCode": "06822",
+      "name": "Pimpri Chinchwad Education Trust's Pimpri Chinchwad College Of Engineering And Research, Ravet",
+      "address": "Survey No.10, Laxmi Nagar, Ravet Plot No. B of 110(z), 110(s), Haveli, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06822"
+    },
+    {
+      "capInstituteCode": "06834",
+      "name": "Dr.D.Y.Patil College Of Engineering & Innovation,Talegaon",
+      "address": "Sr.No.27/A/1/2k, Near Talegaon Railway Station, A/P Varale, Talegaon, Tal-Maval,Dist Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06834"
+    },
+    {
+      "capInstituteCode": "06991",
+      "name": "Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune",
+      "address": "S.No. 32/1/A/7, Varale, Talegaon, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=06991"
+    },
+    {
+      "capInstituteCode": "16006",
+      "name": "COEP Technological University",
+      "address": "Wellesly Road, Shivaji Nagar, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "University",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16006"
+    },
+    {
+      "capInstituteCode": "16351",
+      "name": "Vidya Niketan Institute of Engineering & Technology, Lakhewadi",
+      "address": "A/P Lakhewadi, Taluka Indapur, District Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16351"
+    },
+    {
+      "capInstituteCode": "16352",
+      "name": "Yashoda Mahadeo Kakade College of Engineering, Talegaon",
+      "address": "Survey No. 28A, Talegaon Chakan road, Talegaon Dabhade, Talegaon Dhabhade, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16352"
+    },
+    {
+      "capInstituteCode": "16354",
+      "name": "DNYANVILAS COLLEGE OF ENGINEERING",
+      "address": "PIMPRI-CHINCHWAD ,GAT NO.76,DUDULGAON,PIMPRI-CHINCHWAD PUNE,MAHARASHTRA, 412105",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16354"
+    },
+    {
+      "capInstituteCode": "16355",
+      "name": "Audyogik Shikshan Mandal's Nextgen Technical Campus",
+      "address": "Survey No.401/2/3, Old Pune-Mumbai Road, Adjacent to Parshwa Pragyalaya Jain Mandir, Talegaon Dabhade, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16355"
+    },
+    {
+      "capInstituteCode": "16357",
+      "name": "MES MUKUNDDAS LOHIA COLLEGE OF ENGINEERING",
+      "address": "C.T.S. No. 30, Plot No.28, T.P.S. No.1, Abasaheb Garware Campus, Karve Road, Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16357"
+    },
+    {
+      "capInstituteCode": "16361",
+      "name": "Zeal College of Engineering & Research, Induri, Pune (Off Campus-Induri)",
+      "address": "Gat No.354/1, Talegaon-Chakan Road, Induri, Taluka Maval, Dist.Pune",
+      "district": "Pune",
+      "region": "Pune",
+      "capStatus": "Un-Aided",
+      "sourceUrl": "https://fe2025.mahacet.org/StaticPages/frmInstituteSummary.aspx?InstituteCode=16361"
+    }
+  ]
+}
